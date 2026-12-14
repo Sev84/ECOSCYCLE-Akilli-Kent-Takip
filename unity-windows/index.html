@@ -66,6 +66,11 @@
         note.style.cssText = "font: 18px system-ui; padding: 2rem; background: #eef5f6; color: #123b44";
         note.textContent = "Bu sürüm Windows tarayıcısında denemek içindir. Telefon sürümü henüz gerçek cihazda test edilmedi.";
         document.body.appendChild(note);
+        var mobileLink = document.createElement("a");
+        mobileLink.href = "../unity/?mobile=1";
+        mobileLink.textContent = "Telefonda önceki hafif sürümü aç";
+        mobileLink.style.cssText = "display:inline-block;margin:0 2rem;padding:.8rem 1rem;font:600 16px system-ui;background:#123b44;color:white;border-radius:.4rem";
+        document.body.appendChild(mobileLink);
       } else {
       var buildUrl = "Build";
       var loaderUrl = buildUrl + "/Web_Water_Balance_20261214.loader.js";
