@@ -88,7 +88,7 @@
 
         // To lower canvas resolution on mobile devices to gain some
         // performance, uncomment the following line:
-        // config.devicePixelRatio = 1;
+        config.devicePixelRatio = 1;
 
 
       } else {
@@ -128,7 +128,7 @@
       (async()=>{
         if(!isSecureContext || !('serviceWorker' in navigator) || navigator.onLine===false) throw Error('Preview unavailable');
         const sw=navigator.serviceWorker;
-        const expected=new URL('./data-preview-949155a019f2f634.js',location.href).href;
+        const expected=new URL('./data-preview-949155a019f2f634-v2.js',location.href).href;
         await sw.register(expected,{scope:'./',updateViaCache:'none'});
         await new Promise((ok,fail)=>{
           const t=setTimeout(()=>{sw.removeEventListener('controllerchange',test);fail(Error('Worker not controlling'));},12000);
